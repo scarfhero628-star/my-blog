@@ -1,5 +1,13 @@
 [
   {
+    "slug": "vitest-unit-testing-guide",
+    "title": "Vitest 완전 가이드 — Jest보다 빠른 차세대 JavaScript 단위 테스트 도구",
+    "date": "2026-12-02",
+    "tags": ["Vitest", "단위 테스트", "JavaScript", "TypeScript", "테스팅"],
+    "description": "Vite 기반의 차세대 테스트 프레임워크 Vitest로 빠르고 간결한 단위 테스트를 작성하는 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "domain-driven-design-guide",
     "title": "도메인 주도 설계(DDD) 완전 가이드 — 비즈니스와 코드를 연결하는 소프트웨어 설계 철학",
     "date": "2026-12-01",
