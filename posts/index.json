@@ -1,5 +1,13 @@
 [
   {
+    "slug": "storybook-component-driven-development",
+    "title": "Storybook 완전 가이드 — 컴포넌트 주도 개발로 UI 품질을 높이는 법",
+    "date": "2026-12-03",
+    "tags": ["Storybook", "프론트엔드", "UI 테스트", "컴포넌트", "개발 생산성"],
+    "description": "Storybook으로 컴포넌트를 독립적으로 개발하고 문서화해 팀 협업과 UI 품질을 동시에 높이는 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "vitest-unit-testing-guide",
     "title": "Vitest 완전 가이드 — Jest보다 빠른 차세대 JavaScript 단위 테스트 도구",
     "date": "2026-12-02",
