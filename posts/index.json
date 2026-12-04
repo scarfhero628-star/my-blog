@@ -1,5 +1,13 @@
 [
   {
+    "slug": "grpc-guide",
+    "title": "gRPC 완전 가이드 — REST를 넘어 고성능 서비스 간 통신 구현하기",
+    "date": "2026-12-04",
+    "tags": ["gRPC", "Protobuf", "API", "백엔드", "마이크로서비스"],
+    "description": "Protocol Buffers와 HTTP/2 기반의 고성능 RPC 프레임워크 gRPC의 핵심 개념과 실전 활용법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "storybook-component-driven-development",
     "title": "Storybook 완전 가이드 — 컴포넌트 주도 개발로 UI 품질을 높이는 법",
     "date": "2026-12-03",
