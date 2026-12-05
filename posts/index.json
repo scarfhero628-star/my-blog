@@ -1,5 +1,13 @@
 [
   {
+    "slug": "zod-runtime-validation-guide",
+    "title": "Zod 완전 가이드 — 런타임 타입 검증으로 TypeScript를 더 안전하게 사용하기",
+    "date": "2026-12-05",
+    "tags": ["Zod", "TypeScript", "런타임 검증", "스키마", "웹 개발"],
+    "description": "TypeScript의 컴파일 타임 한계를 보완하는 Zod 스키마 라이브러리로 런타임에서도 타입 안전성을 확보하는 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "grpc-guide",
     "title": "gRPC 완전 가이드 — REST를 넘어 고성능 서비스 간 통신 구현하기",
     "date": "2026-12-04",
