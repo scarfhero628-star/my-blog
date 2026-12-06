@@ -1,5 +1,13 @@
 [
   {
+    "slug": "trpc-end-to-end-type-safety",
+    "title": "tRPC 완전 가이드 — 코드 생성 없이 풀스택 타입 안전성을 구현하는 법",
+    "date": "2026-12-06",
+    "tags": ["tRPC", "TypeScript", "API", "Next.js", "풀스택"],
+    "description": "tRPC로 클라이언트와 서버 사이의 타입을 자동으로 공유해 런타임 오류 없는 풀스택 TypeScript 개발을 실현하는 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "zod-runtime-validation-guide",
     "title": "Zod 완전 가이드 — 런타임 타입 검증으로 TypeScript를 더 안전하게 사용하기",
     "date": "2026-12-05",
