@@ -1,5 +1,13 @@
 [
   {
+    "slug": "typescript-decorators-guide",
+    "title": "TypeScript 데코레이터 완전 가이드 — 메타프로그래밍으로 코드를 더 선언적으로 만들기",
+    "date": "2026-12-12",
+    "tags": ["TypeScript", "데코레이터", "메타프로그래밍", "NestJS", "클래스"],
+    "description": "TypeScript 데코레이터의 핵심 개념과 클래스·메서드·프로퍼티 데코레이터 활용법을 실전 예제와 함께 소개합니다.",
+    "readingTime": 5
+  },
+  {
     "slug": "prisma-orm-guide",
     "title": "Prisma ORM 완전 가이드 — 타입 안전한 데이터베이스 접근으로 백엔드 개발을 혁신하는 법",
     "date": "2026-12-11",
