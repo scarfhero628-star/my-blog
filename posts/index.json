@@ -1,5 +1,13 @@
 [
   {
+    "slug": "deployment-strategies-guide",
+    "title": "배포 전략 완전 가이드 — Blue-Green, Canary, Rolling 배포로 무중단 서비스 운영하기",
+    "date": "2026-12-16",
+    "tags": ["배포 전략", "DevOps", "Blue-Green", "Canary", "무중단 배포"],
+    "description": "Blue-Green, Canary, Rolling 배포 전략의 차이를 이해하고, 서비스 중단 없이 안전하게 새 버전을 출시하는 실전 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "micro-frontends-guide",
     "title": "마이크로 프론트엔드 완전 가이드 — 대규모 프론트엔드를 독립 팀으로 분리하는 아키텍처 패턴",
     "date": "2026-12-15",
