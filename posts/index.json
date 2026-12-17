@@ -1,5 +1,13 @@
 [
   {
+    "slug": "web-image-optimization-guide",
+    "title": "웹 이미지 최적화 완전 가이드 — WebP·AVIF·Lazy Loading으로 페이지 속도 2배 올리기",
+    "date": "2026-12-17",
+    "tags": ["이미지 최적화", "웹 성능", "WebP", "AVIF", "Lazy Loading"],
+    "description": "현대 이미지 포맷과 로딩 전략을 활용해 웹 페이지의 LCP를 획기적으로 개선하고 대역폭을 절감하는 실전 최적화 방법을 소개합니다.",
+    "readingTime": 4
+  },
+  {
     "slug": "deployment-strategies-guide",
     "title": "배포 전략 완전 가이드 — Blue-Green, Canary, Rolling 배포로 무중단 서비스 운영하기",
     "date": "2026-12-16",
