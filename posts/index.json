@@ -1,5 +1,13 @@
 [
   {
+    "slug": "css-dark-mode-guide",
+    "title": "CSS 다크 모드 구현 가이드 — prefers-color-scheme과 CSS 변수로 깜빡임 없는 테마 전환 만들기",
+    "date": "2026-12-19",
+    "tags": ["CSS", "다크 모드", "웹 개발", "접근성", "프론트엔드"],
+    "description": "prefers-color-scheme, CSS 변수, color-scheme 속성을 조합해 시스템 설정을 따르면서 수동 전환도 지원하는 다크 모드를 구현하는 방법을 정리합니다.",
+    "readingTime": 3
+  },
+  {
     "slug": "conventional-commits-semver-guide",
     "title": "Conventional Commits와 시맨틱 버저닝 가이드 — 커밋 메시지로 릴리스와 체인지로그를 자동화하기",
     "date": "2026-12-18",
