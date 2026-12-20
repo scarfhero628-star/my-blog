@@ -1,5 +1,13 @@
 [
   {
+    "slug": "javascript-proxy-reflect-guide",
+    "title": "JavaScript Proxy와 Reflect 가이드 — 객체 접근을 가로채 검증·로깅·반응형 상태 만들기",
+    "date": "2026-12-20",
+    "tags": ["JavaScript", "Proxy", "Reflect", "메타프로그래밍", "프론트엔드"],
+    "description": "Proxy와 Reflect로 객체의 읽기·쓰기를 가로채 검증, 로깅, 반응형 상태 관리를 구현하는 방법을 예제 중심으로 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-dark-mode-guide",
     "title": "CSS 다크 모드 구현 가이드 — prefers-color-scheme과 CSS 변수로 깜빡임 없는 테마 전환 만들기",
     "date": "2026-12-19",
