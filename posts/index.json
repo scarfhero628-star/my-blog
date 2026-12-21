@@ -1,5 +1,13 @@
 [
   {
+    "slug": "javascript-temporal-api-guide",
+    "title": "JavaScript Temporal API 가이드 — Date의 함정을 벗어나 날짜와 시간을 안전하게 다루기",
+    "date": "2026-12-21",
+    "tags": ["JavaScript", "Temporal", "날짜와 시간", "프론트엔드"],
+    "description": "Date 객체의 고질적인 문제를 해결하는 Temporal API의 핵심 타입과 사용법을 예제로 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "javascript-proxy-reflect-guide",
     "title": "JavaScript Proxy와 Reflect 가이드 — 객체 접근을 가로채 검증·로깅·반응형 상태 만들기",
     "date": "2026-12-20",
