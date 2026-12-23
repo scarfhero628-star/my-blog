@@ -1,5 +1,18 @@
 [
   {
+    "slug": "intersection-observer-guide",
+    "title": "Intersection Observer 가이드 — 스크롤 이벤트 없이 요소의 가시성 감지하기",
+    "date": "2026-12-23",
+    "tags": [
+      "JavaScript",
+      "Intersection Observer",
+      "웹 성능",
+      "프론트엔드"
+    ],
+    "description": "scroll 이벤트 대신 Intersection Observer로 지연 로딩, 무한 스크롤, 스크롤 애니메이션을 효율적으로 구현하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-has-selector-guide",
     "title": "CSS :has() 선택자 가이드 — 부모 선택자로 JavaScript 없이 상태 기반 스타일링하기",
     "date": "2026-12-22",
