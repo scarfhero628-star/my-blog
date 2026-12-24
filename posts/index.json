@@ -1,5 +1,18 @@
 [
   {
+    "slug": "css-logical-properties-guide",
+    "title": "CSS 논리 속성 가이드 — left/right 대신 inline/block으로 다국어 레이아웃 만들기",
+    "date": "2026-12-24",
+    "tags": [
+      "CSS",
+      "논리 속성",
+      "국제화",
+      "프론트엔드"
+    ],
+    "description": "margin-left 같은 물리 속성 대신 margin-inline-start 같은 논리 속성을 써서 RTL과 세로쓰기까지 대응하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "intersection-observer-guide",
     "title": "Intersection Observer 가이드 — 스크롤 이벤트 없이 요소의 가시성 감지하기",
     "date": "2026-12-23",
