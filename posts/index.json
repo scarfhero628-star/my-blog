@@ -1,5 +1,18 @@
 [
   {
+    "slug": "view-transitions-api-guide",
+    "title": "View Transitions API 가이드 — 페이지 전환 애니메이션을 몇 줄로 구현하기",
+    "date": "2026-12-25",
+    "tags": [
+      "CSS",
+      "JavaScript",
+      "View Transitions",
+      "프론트엔드"
+    ],
+    "description": "View Transitions API로 DOM 변경과 페이지 이동에 부드러운 전환 효과를 적용하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-logical-properties-guide",
     "title": "CSS 논리 속성 가이드 — left/right 대신 inline/block으로 다국어 레이아웃 만들기",
     "date": "2026-12-24",
