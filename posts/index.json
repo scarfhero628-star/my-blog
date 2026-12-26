@@ -1,5 +1,18 @@
 [
   {
+    "slug": "abortcontroller-cancellation-guide",
+    "title": "AbortController 가이드 — fetch 요청과 비동기 작업을 안전하게 취소하기",
+    "date": "2026-12-26",
+    "tags": [
+      "JavaScript",
+      "AbortController",
+      "비동기",
+      "프론트엔드"
+    ],
+    "description": "AbortController와 AbortSignal로 fetch, 이벤트 리스너, 타임아웃을 깔끔하게 취소하고 경쟁 상태를 막는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "view-transitions-api-guide",
     "title": "View Transitions API 가이드 — 페이지 전환 애니메이션을 몇 줄로 구현하기",
     "date": "2026-12-25",
