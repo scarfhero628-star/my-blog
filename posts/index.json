@@ -1,5 +1,18 @@
 [
   {
+    "slug": "html-popover-dialog-guide",
+    "title": "HTML Popover와 dialog 가이드 — JavaScript 없이 모달과 팝오버 만들기",
+    "date": "2026-12-27",
+    "tags": [
+      "HTML",
+      "Popover",
+      "접근성",
+      "프론트엔드"
+    ],
+    "description": "popover 속성과 dialog 요소로 모달, 툴팁, 메뉴를 JavaScript 최소화로 구현하고 접근성까지 챙기는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "abortcontroller-cancellation-guide",
     "title": "AbortController 가이드 — fetch 요청과 비동기 작업을 안전하게 취소하기",
     "date": "2026-12-26",
