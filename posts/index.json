@@ -1,5 +1,18 @@
 [
   {
+    "slug": "css-cascade-layers-guide",
+    "title": "CSS Cascade Layers 가이드 — @layer로 specificity 전쟁 끝내기",
+    "date": "2026-12-28",
+    "tags": [
+      "CSS",
+      "Cascade Layers",
+      "아키텍처",
+      "프론트엔드"
+    ],
+    "description": "@layer로 스타일의 우선순위를 명시적으로 설계해 !important와 선택자 경쟁 없이 CSS를 관리하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "html-popover-dialog-guide",
     "title": "HTML Popover와 dialog 가이드 — JavaScript 없이 모달과 팝오버 만들기",
     "date": "2026-12-27",
