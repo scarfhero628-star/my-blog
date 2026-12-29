@@ -1,5 +1,18 @@
 [
   {
+    "slug": "clipboard-api-guide",
+    "title": "Clipboard API 가이드 — 복사·붙여넣기를 안전하고 현대적으로 구현하기",
+    "date": "2026-12-29",
+    "tags": [
+      "JavaScript",
+      "Clipboard API",
+      "웹 API",
+      "프론트엔드"
+    ],
+    "description": "navigator.clipboard로 텍스트와 이미지를 복사·붙여넣기하고 권한과 폴백까지 다루는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-cascade-layers-guide",
     "title": "CSS Cascade Layers 가이드 — @layer로 specificity 전쟁 끝내기",
     "date": "2026-12-28",
