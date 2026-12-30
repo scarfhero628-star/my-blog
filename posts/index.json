@@ -1,5 +1,18 @@
 [
   {
+    "slug": "css-subgrid-guide",
+    "title": "CSS Subgrid 가이드 — 중첩된 그리드를 부모 트랙에 정렬하기",
+    "date": "2026-12-30",
+    "tags": [
+      "CSS",
+      "Subgrid",
+      "레이아웃",
+      "프론트엔드"
+    ],
+    "description": "subgrid로 카드 같은 중첩 요소의 내부 영역을 부모 그리드 트랙에 맞춰 정렬하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "clipboard-api-guide",
     "title": "Clipboard API 가이드 — 복사·붙여넣기를 안전하고 현대적으로 구현하기",
     "date": "2026-12-29",
