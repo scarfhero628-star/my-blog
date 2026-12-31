@@ -1,5 +1,18 @@
 [
   {
+    "slug": "css-anchor-positioning-guide",
+    "title": "CSS Anchor Positioning 가이드 — 툴팁과 팝오버를 CSS만으로 기준 요소에 붙이기",
+    "date": "2026-12-31",
+    "tags": [
+      "CSS",
+      "Anchor Positioning",
+      "레이아웃",
+      "프론트엔드"
+    ],
+    "description": "anchor-name과 position-anchor로 툴팁·드롭다운을 JavaScript 계산 없이 기준 요소 옆에 배치하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-subgrid-guide",
     "title": "CSS Subgrid 가이드 — 중첩된 그리드를 부모 트랙에 정렬하기",
     "date": "2026-12-30",
