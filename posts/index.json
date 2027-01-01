@@ -1,5 +1,18 @@
 [
   {
+    "slug": "structured-clone-deep-copy-guide",
+    "title": "structuredClone 가이드 — JSON 꼼수 없이 안전하게 깊은 복사하기",
+    "date": "2027-01-01",
+    "tags": [
+      "JavaScript",
+      "structuredClone",
+      "웹 API",
+      "프론트엔드"
+    ],
+    "description": "structuredClone으로 Date, Map, Set까지 보존하는 깊은 복사를 구현하고 한계와 대안을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "css-anchor-positioning-guide",
     "title": "CSS Anchor Positioning 가이드 — 툴팁과 팝오버를 CSS만으로 기준 요소에 붙이기",
     "date": "2026-12-31",
