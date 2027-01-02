@@ -1,5 +1,18 @@
 [
   {
+    "slug": "css-color-mix-guide",
+    "title": "CSS color-mix() 가이드 — 색상 변형을 변수 하나로 만들기",
+    "date": "2027-01-02",
+    "tags": [
+      "CSS",
+      "color-mix",
+      "디자인 토큰",
+      "프론트엔드"
+    ],
+    "description": "color-mix()와 상대 색상 문법으로 hover, 비활성, 투명 색상을 기준 색 하나에서 계산하는 방법을 정리합니다.",
+    "readingTime": 2
+  },
+  {
     "slug": "structured-clone-deep-copy-guide",
     "title": "structuredClone 가이드 — JSON 꼼수 없이 안전하게 깊은 복사하기",
     "date": "2027-01-01",
